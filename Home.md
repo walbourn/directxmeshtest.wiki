@@ -4,6 +4,7 @@ _Test media is not included in the repository._
 
 # Setup
 
-* Clone the DirectXMesh project to a directory `mypath\DirectXMesh`
-* `cd mypath\DirectXMesh`
+* `cd mypath`
+* `git clone https://github.com/Microsoft/DirectXMesh.git`
+* `cd DirectXMesh`
 * `git clone https://github.com/walbourn/directxmeshtest.git Tests`
