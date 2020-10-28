@@ -3,6 +3,7 @@ This is a repository for the test suite for DirectXMesh on [GitHub](https://gith
 # Setup
 
 * `cd mypath`
+* `git clone https://github.com/walbourn/directxmeshmedia.git`  (requires git-LFS)
 * `git clone https://github.com/Microsoft/DirectXMesh.git`
 * `cd DirectXMesh`
 * `git clone https://github.com/walbourn/directxmeshtest.git Tests`
